@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kerala's No.1 Software Training</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/luminaricon-removebg-preview.png"
+      type="image/x-icon"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sintony:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    .one span{
+      color: darkviolet;
+
+    }
+    .two span{
+       color: darkviolet;
+    }
+    body{
+      background-color:rgb(237, 237, 240);
+    }
+    nav span{
+      color: darkviolet;
+    }
+    .dark-violet-text {
+  color: #9400D3;
+    }
+    .oky{
+       background-color: darkviolet;
+    }
+    .recommended-tag {
+      position: absolute;
+      top: 191px;
+      left: 0px;
+      background: #ca1d96;
+     
+      padding: 4px 10px;
+      /* border-radius: 5px; */
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .newone-tag{
+      position: absolute;
+      top: 179px;
+      left: 0px;
+      background: blue;
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .recommende-tag {
+      position: absolute;
+      top: 179px;
+      left: 0px;
+      background: #ca1d96;     
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .mostplaced-tag{
+      position: absolute;
+      top: 155px;
+      left: 0px;
+      background-color:green;     
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .recommend-tag {
+      position: absolute;
+      top: 164px;
+      left: 0px;
+      background: #ca1d96;    
+      color: white; 
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .mostplace-tag{
+      position: absolute;
+      top: 165px;
+      left: 0px;
+      background-color:green;     
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .mostplac-tag{
+      position: absolute;
+      top: 165px;
+      left: 0px;
+      background-color:green;     
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .newon-tag{
+      position: absolute;
+      top: 163px;
+      left: 0px;
+      background: blue;
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .recommen-tag {
+      position: absolute;
+      top: 165px;
+      left: 0px;
+      background: #ca1d96;    
+      color: white; 
+      padding: 4px 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .uno img{
+      width: 100%;
+      height: 191px;
+      object-fit: cover;
+    }
+    .op img{
+       width: 100%;
+      height: 192px;
+      object-fit: cover;
+    }
+    .animate-badge {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(128, 0, 128, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(128, 0, 128, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(128, 0, 128, 0);
+  }
+}
+  </style>
+<body>
+    <div style="height:  100vh;" class="container ">
+      <div class="two mt-3">
+        <span
+          class="p-1 fw-bold bg-primary-subtle border border-primary-subtle rounded-3"
+        >
+          10+ Unique Online & Offline Courses
+        </span>
+      </div>
+        <div class="container-fluid ">
+       
+          <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"
+            ><h1 class="fw-bold">Our <span>Featured </span>Courses</h1></a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-4 mb-lg-0 gap-3 me-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">
+                  <span class="fw-bold">All Courses<span class="badge "><sup><span class="oky rounded-2 text-light">New</span></sup></span> </span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-primary-emphasis" href="#">New One</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link disabled text-primary-emphasis" aria-disabled="true"
+                  >Recommended</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-primary-emphasis" href="#">Most Placed</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+     </div>
+
+      <div class="d-flex gap-5">
+
+              <!-- card1 -->
+        <div class="mt-4 bg-body-tertiary rounded  border border-bg-dark position-relative" style="width: 22rem">
+          <img
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/mearn.jpg"
+            class="card-img-top rounded "
+            alt="..."
+          />
+          <span class="recommended-tag  rounded-end-3 text-light animate-badge">Recommended</span>
+
+
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex justify-content-evenly text-secondary  ">
+             
+              <small><i class="fa-solid fa-book"></i>7 Modules</small>
+               <small> <i class="fa-solid fa-clock"></i>6 Months</small>
+                
+            </div>
+             
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">MEA(R)N Stack Web Development Expert</a>
+          <div class="text-warning mt-2">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.98)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-3">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+
+    <!-- card2 -->
+        <div class="mt-4 bg-body-tertiary rounded border border-bg-dark position-relative" style="width: 23rem">
+          <img
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/robotic.jpeg"
+            class="card-img-top rounded"
+            alt="..."
+          />
+           <span class="newone-tag  rounded-end-3 text-light animate-badge ">New One</span>
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex text-secondary justify-content-evenly ">
+             
+               <small> <i class="fa-solid fa-book"></i>9 Modules</small>
+                <small><i class="fa-solid fa-clock"></i>5 Months</small>
+              
+            </div>
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Robotics with AI & IoT Training</a>
+          <div class="text-warning mt-3">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.98)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-1 mt-5">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- card3 -->
+        <div class="mt-4 bg-body-tertiary rounded  border border-bg-dark position-relative" style="width: 23rem">
+          <img
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/1704974672404.jpeg"
+            class="card-img-top rounded"
+            alt="..."
+          />
+          <span class="recommende-tag  rounded-end-3 text-light animate-badge ">Recommended</span>
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex text-secondary justify-content-evenly ">
+
+             <small><i class="fa-solid fa-book"></i>11 Modules</small>
+                <small><i class="fa-solid fa-clock"></i>5 Months</small>
+              
+            </div>
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Software Testing Training (AI Powered) - Manual & Automation</a>
+          <div class="text-warning mt-3">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.88)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-2">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+      </div>
+    <!-- next -->
+    
+      <div class="d-flex gap-5 mt-2">
+
+              <!-- card1 -->
+        <div class="mt-4 rounded bg-body-tertiary  border border-bg-dark position-relative" style="width: 22rem">
+          <img
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/django-course-thumbnail.jpg"
+            class="card-img-top rounded"
+            alt="..."
+          />
+           <span class="mostplaced-tag  rounded-end-3 text-light animate-badge ">Most Placed</span>
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex text-secondary justify-content-evenly ">
+           <small>  <i class="fa-solid fa-book"></i>5 Modules</small>
+                <small><i class="fa-solid fa-clock"></i>6.5 Months</small>
+            </div>
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Python Django - React - Full Stack Web Development Expert</a>
+          <div class="text-warning mt-2">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.67)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-3">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+
+    <!-- card2 -->
+        <div class="mt-4 bg-body-tertiary rounded border border-bg-dark position-relative" style="width: 23rem">
+          <div class="op">
+             <img
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/ds_cjuFo7i.jpeg"
+            class="card-img-top rounded"
+            alt="..."
+          />
+          </div>
+          <span class="recommend-tag  rounded-end-3 animate-badge ">Recommended</span>
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex text-secondary justify-content-evenly ">
+            <small> <i class="fa-solid fa-book"></i>10 Modules</small>
+                <small><i class="fa-solid fa-clock"></i>7 Months</small>
+            </div>
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">PYTHON DATA SCIENCE - ML - AI - & Power BI</a>
+          <div class="text-warning mt-3">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.95)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-1 mt-">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- card3 -->
+        <div class="mt-4 bg-body-tertiary rounded  border border-bg-dark position-relative" style="width: 23rem">
+          <img
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/spring_M2WFgIG.jpg"
+            class="card-img-top rounded"
+            alt="..."
+          />
+          <span class="mostplace-tag text-light  rounded-end-3 animate-badge ">Most Placed</span>
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex text-secondary justify-content-evenly ">
+              <small><i class="fa-solid fa-book"></i>8 Modules</small>
+                <small><i class="fa-solid fa-clock"></i>4 Months</small>
+            </div>
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Java Spring Full Stack Development</a>
+          <div class="text-warning mt-3">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.76)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-2">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+      </div>
+
+<!-- next -->
+     <div class="d-flex gap-5 mt-2 mb-3">
+
+              <!-- card1 -->
+        <div class="mt-4 bg-body-tertiary rounded  border border-bg-dark position-relative" style="width: 22rem">
+          <img width="100%"
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/asp.net.jpg"
+            class="card-img-top rounded"
+            alt="..."
+          />
+          <span class="mostplac-tag text-light rounded-end-2 animate-badge ">Most Placed</span>
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex text-secondary justify-content-evenly">
+             <small><i class="fa-solid fa-book"></i>9 Modules</small>
+               <small> <i class="fa-solid fa-clock"></i>5 Months</small>
+            </div>
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Asp.net MVC with Angular - Full Stack</a>
+          <div class="text-warning mt-2">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.78)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-3">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+
+    <!-- card2 -->
+        <div class="mt-4 bg-body-tertiary rounded position-relative" style="width: 23rem">
+          <div class="uno">
+             <img 
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/data_analysis_Khz1Nw4.jpg"
+            class="width:100% card-img-top rounded"
+            alt="..."
+          />
+          </div>
+          <span class="newon-tag text-light rounded-end-2 animate-badge ">New One</span>
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex text-secondary justify-content-evenly">
+              <small><i class="fa-solid fa-book"></i>4 Modules</small>
+                <small><i class="fa-solid fa-clock"></i>4 Months</small>
+            </div>
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Python Data Analytics with <br> Power BI</a>
+          <div class="text-warning mt-3">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.98)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-1 mt-3">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- card3 -->
+        <div class="mt-4 bg-body-tertiary rounded  position-relative" style="width: 23rem">
+          <img style="max-width: 100%;"
+            src="https://d3eqn3hw2x95rk.cloudfront.net/course_image/flutter.webp"
+            class="width:100% card-img-top rounded "
+            alt="..."
+          />
+          <span class="recommen-tag rounded-3 text-light animate-badge ">Recommended</span>
+          <div class="card-body mt-3 ms-3 me-3 ">
+            <div class="d-flex text-secondary justify-content-evenly">
+              <small><i class="fa-solid fa-book"></i>4 Modules</small>
+                <small><i class="fa-solid fa-clock"></i>5 Months</small>
+            </div>
+            <a href="#" class="text-primary-emphasis text-dark fs-5  link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover">Best Flutter Training In Kochi (Cochin) & Calicut (Kozhikode)</a>
+          <div class="text-warning mt-3">
+            <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star">
+
+            </i><i class="fa-solid fa-star"></i><span class="text-dark">  (4.9)</span></p>
+          </div>
+          <p class="text-secondary">🏆 100% Placement assistance 🏆</p>
+         
+          <div class="text-center mb-2">
+            <a href="#" class="card-link link-offset-2 link-underline link-underline-opacity-0 fw-bold text-primary-emphasis">See more..</a>
+          </div>
+        </div>
+      </div>
+      </div>
+
+  </body>
+</html>
